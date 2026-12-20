@@ -4,46 +4,51 @@
 #
 #    pip-compile Examples/Python/tests/requirements.in
 #
-awkward==2.8.3
+awkward==2.15.1
     # via
     #   -r Examples/Python/tests/requirements.in
     #   uproot
-awkward-cpp==46
+awkward-cpp==59
     # via awkward
-cramjam==2.10.0
+cramjam==2.15.0
     # via uproot
-execnet==2.1.1
+execnet==2.1.2
     # via pytest-xdist
-fsspec==2025.3.2
+fsspec==2026.9.0
     # via
     #   awkward
     #   uproot
-iniconfig==2.1.0
+iniconfig==2.3.1
     # via pytest
-numpy==2.2.6
+numpy==2.5.5
     # via
     #   awkward
     #   awkward-cpp
     #   uproot
-packaging==25.0
+packaging==26.4
     # via
     #   awkward
     #   pytest
+    #   pytest-check
     #   uproot
-pluggy==1.6.0
+pluggy==1.7.0
+    # via
+    #   pytest
+    #   pytest-xdist
+pygments==2.21.0
     # via pytest
-pytest==8.3.5
+pytest==9.2.0
     # via
     #   -r Examples/Python/tests/requirements.in
     #   pytest-check
     #   pytest-xdist
-pytest-check==2.5.3
+pytest-check==3.2.0
     # via -r Examples/Python/tests/requirements.in
-pytest-xdist==3.6.1
+pytest-xdist==3.9.0
     # via -r Examples/Python/tests/requirements.in
-pyyaml==6.0.2
+pyyaml==6.0.5
     # via -r Examples/Python/tests/requirements.in
-uproot==5.6.2
+uproot==5.7.9
     # via -r Examples/Python/tests/requirements.in
-xxhash==3.5.0
+xxhash==4.1.0
     # via uproot
